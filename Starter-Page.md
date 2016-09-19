@@ -1,5 +1,6 @@
 # Basic Allyship Guidelines
-* Don't come to Dolores Park during Pride
+* Don't attend PRIDE because "it's the thing to do." Attend to learn, grow, and to support the LGBTQ community
+* Keep in mind that PRIDE is not there for your entertainment. It is a way for the Queer Community to express PRIDE for who we are. Don't make it about you.
 * Be kind
 * Ask about other pronouns (and share yours)
 
