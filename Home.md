@@ -1,0 +1,3 @@
+- MacKenzie Child on YouTube
+- Sarah Spikes on Udacity
+- Stella Furtado (local perf and drag king, Ms. SF Leather)
