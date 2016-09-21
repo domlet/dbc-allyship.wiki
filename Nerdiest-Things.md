@@ -1,2 +1,2 @@
-* [Tom Lehrer CHEMISTRY element song](https://www.youtube.com/watch?v=aPq3SEteEJc) - [Lyrics](http://www.lyricsfreak.com/t/tom+lehrer/the+elements_20138388.html)
+* [CHEMISTRY element song](https://www.youtube.com/watch?v=aPq3SEteEJc) - Tom Lehrer
 * [Nations of the World (With Lyrics)](https://www.youtube.com/watch?v=5pOFKmk7ytU) - Animaniacs
